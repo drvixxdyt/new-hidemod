@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hidemod",
+  "version": "1.1.0",
+  "name": "Hide Entities",
+  "description": "Ukrywanie graczy i mobow z menu pod klawiszem.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.hidemod.HideMod"] },
+  "mixins": ["hidemod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

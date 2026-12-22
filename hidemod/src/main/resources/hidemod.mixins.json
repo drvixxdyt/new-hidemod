@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.hidemod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityRenderDispatcherMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
